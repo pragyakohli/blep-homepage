@@ -2127,6 +2127,37 @@ html body .hp-own .own-card .own-go svg {
   html body .hp-own .own-card > div:nth-child(2) > div > div:first-child:not(#_):not(#_) { font-size: 24px !important; }
 }
 
+/* Shared card silhouette across the homepage. Circular controls and chips keep their own shapes. */
+html body :is(
+  .own-card,
+  .bs-card,
+  .bs-media,
+  .rv-card,
+  .rn-card,
+  .vt-g > figure,
+  .hp-subs-card,
+  .hp-subs-img,
+  .fd-sec,
+  .fd-card,
+  .cn-r,
+  .hp-faq [role="img"],
+  .df-item,
+  .df-v2 .df-head,
+  .hn-tile,
+  .rn-tile,
+  .rn-panel
+):not(#_):not(#_) {
+  border-radius: 8px !important;
+}
+html body :is(.bs-card, .rv-card, .rn-card, .fd-sec, .df-item, .hn-tile, .rn-tile, .rn-panel):not(#_):not(#_) {
+  overflow: hidden;
+}
+html body .bs-media:not(#_):not(#_),
+html body .hp-subs-img:not(#_):not(#_),
+html body .hp-faq [role="img"]:not(#_) {
+  overflow: hidden;
+}
+
 /* Bruno's diet chart: navy card, white text, lilac value pills stay the brightest thing */
 html body .fd-sec .fd-card:not(#_):not(#_) { background: #0E2671; border-color: #0E2671; }
 html body .fd-sec .fd-card:not(#_) .fd-title:not(#_) { color: #FFFFFF; }
