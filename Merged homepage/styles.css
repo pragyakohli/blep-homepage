@@ -2232,3 +2232,18 @@ html body .hp-best .bs-buy .btn-f:not(#_):not(#_) { height: 40px !important; fon
   html body .hp-best .bs-qty button:not(#_) { width: 24px !important; height: 24px !important; }
   html body .hp-best .bs-buy .btn-f:not(#_):not(#_) { height: 36px !important; font-size: 13px !important; }
 }
+
+/* Keep the supporting copy visible on the square pet category tiles. */
+html body .hp-own .own-card > div:nth-child(2) > div > div:nth-child(2):not(#_):not(#_):not(#_) {
+  display: block !important;
+  min-height: 0 !important;
+  margin-top: 7px !important;
+  padding-right: 8px !important;
+  color: #FFFFFF !important;
+  font-size: clamp(14px, 1.1vw, 16px) !important;
+  line-height: 1.25 !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,.3);
+}
+html body .hp-own .own-card > div:nth-child(2):not(#_):not(#_):not(#_) {
+  background: linear-gradient(180deg, rgba(14,38,113,.62), rgba(14,38,113,.28) 72%, transparent 100%);
+}
