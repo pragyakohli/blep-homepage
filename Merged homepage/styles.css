@@ -2248,21 +2248,21 @@ html body .hp-own .own-card > div:nth-child(2):not(#_):not(#_):not(#_) {
   background: linear-gradient(180deg, rgba(14,38,113,.62), rgba(14,38,113,.28) 72%, transparent 100%);
 }
 
-/* Real nutrition: brand-blue sweep behind the ingredient story and on each card caption. */
+/* Real nutrition: black-to-brand-blue section gradient; white caption fade and blue type on cards. */
 html body .rn-v4:not(#_):not(#_):not(#_) {
-  background: linear-gradient(132deg, #091A4D 0%, #0E2671 54%, #3155B7 100%) !important;
+  background: linear-gradient(132deg, #000000 0%, #091A4D 30%, #0E2671 70%, #3155B7 100%) !important;
 }
 html body .rn-v4 .rn-card .rn-info:not(#_):not(#_):not(#_) {
-  background: linear-gradient(to top, rgba(14,38,113,.98) 0%, rgba(14,38,113,.82) 48%, rgba(14,38,113,0) 100%) !important;
-  color: #FFFFFF !important;
+  background: linear-gradient(to top, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 55%, rgba(255,255,255,0) 100%) !important;
+  color: #0E2671 !important;
 }
 html body .rn-v4 .rn-card .rn-info :is(.rn-pn, .rn-ben, .rn-nut):not(#_):not(#_) {
-  color: #FFFFFF !important;
+  color: #0E2671 !important;
 }
 html body .rn-v4:not(#_):not(#_):not(#_) .rn-card:not(#_):not(#_) .rn-info:not(#_):not(#_):not(#_):not(#_):not(#_) {
-  background: linear-gradient(to top, rgba(14,38,113,.98) 0%, rgba(14,38,113,.82) 48%, rgba(14,38,113,0) 100%) !important;
-  color: #FFFFFF !important;
+  background: linear-gradient(to top, rgba(255,255,255,.97) 0%, rgba(255,255,255,.9) 55%, rgba(255,255,255,0) 100%) !important;
+  color: #0E2671 !important;
 }
 html body .rn-v4:not(#_):not(#_):not(#_) .rn-card:not(#_):not(#_) .rn-info :is(.rn-pn, .rn-ben, .rn-nut):not(#_):not(#_):not(#_) {
-  color: #FFFFFF !important;
+  color: #0E2671 !important;
 }
