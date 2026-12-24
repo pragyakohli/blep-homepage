@@ -2266,3 +2266,40 @@ html body .rn-v4:not(#_):not(#_):not(#_) .rn-card:not(#_):not(#_) .rn-info:not(#
 html body .rn-v4:not(#_):not(#_):not(#_) .rn-card:not(#_):not(#_) .rn-info :is(.rn-pn, .rn-ben, .rn-nut):not(#_):not(#_):not(#_) {
   color: #0E2671 !important;
 }
+
+/* Give the square bestseller cards more room and scale their product content back up. */
+@media (min-width: 761px) {
+  html body .hp-best .bs-track > .bs-card:not(#_):not(#_) {
+    flex: 0 0 clamp(360px, 31vw, 420px) !important;
+  }
+}
+@media (min-width: 761px) and (max-width: 1024px) {
+  html body .hp-best .bs-track > .bs-card:not(#_):not(#_) {
+    flex-basis: clamp(320px, 44vw, 380px) !important;
+  }
+}
+html body .hp-best .bs-media:not(#_):not(#_) { flex-basis: 47% !important; }
+html body .hp-best .bs-media > div:first-child:not(.bs-photo-full):not(#_):not(#_) {
+  inset: 0 !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+html body .hp-best .bs-name:not(#_):not(#_) { font-size: 22px !important; }
+html body .hp-best .bs-for:not(#_):not(#_),
+html body .hp-best .bs-more:not(#_):not(#_) { font-size: 14px !important; }
+html body .hp-best .bs-size-label:not(#_):not(#_) { font-size: 14px !important; }
+html body .hp-best .bs-size:not(#_):not(#_) { height: 38px !important; }
+html body .hp-best .bs-size > span:not(#_) { font-size: 15px !important; }
+html body .hp-best .bs-price-row > div:first-child > span:first-child:not(#_) { font-size: 28px !important; }
+html body .hp-best .bs-was:not(#_):not(#_),
+html body .hp-best .bs-off:not(#_):not(#_) { font-size: 14px !important; }
+html body .hp-best .bs-buy .btn-f:not(#_):not(#_) { height: 44px !important; font-size: 17px !important; }
+@media (max-width: 760px) {
+  html body .hp-best .bs-media:not(#_):not(#_) { flex-basis: 42% !important; }
+  html body .hp-best .bs-name:not(#_):not(#_) { font-size: 18px !important; }
+  html body .hp-best .bs-for:not(#_):not(#_),
+  html body .hp-best .bs-more:not(#_):not(#_) { font-size: 13px !important; }
+  html body .hp-best .bs-size-label:not(#_):not(#_) { font-size: 13px !important; }
+  html body .hp-best .bs-price-row > div:first-child > span:first-child:not(#_) { font-size: 23px !important; }
+  html body .hp-best .bs-buy .btn-f:not(#_):not(#_) { height: 38px !important; font-size: 14px !important; }
+}
