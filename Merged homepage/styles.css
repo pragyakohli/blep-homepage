@@ -2042,6 +2042,91 @@ html body .cn-rd:not(#_):not(#_):not(#_) { font-size: 16px; opacity: .85; }
 @media (min-width: 1101px) { html body .cn-rd:not(#_):not(#_):not(#_) { font-size: 15px; } html body .cn-r:not(#_):not(#_):not(#_) { column-gap: 14px; } }
 @media (min-width: 900px) and (max-width: 1439px) { html body .cn-list:not(#_):not(#_):not(#_) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
+/* Pet category cards: square full-bleed image tiles with a title and round arrow. */
+html body .hp-own > div:nth-of-type(2):not(#_):not(#_) {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: clamp(16px, 2vw, 26px) !important;
+}
+html body .hp-own .own-card:not(#_):not(#_):not(#_) {
+  position: relative !important;
+  display: block !important;
+  aspect-ratio: 1 / 1 !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 8px !important;
+  background: #2a241f !important;
+  color: #fff !important;
+  isolation: isolate;
+}
+html body .hp-own .own-card > div:first-child:not(#_):not(#_):not(#_) {
+  position: absolute !important;
+  inset: 0 !important;
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  border-radius: inherit !important;
+}
+html body .hp-own .own-card .own-img:not(#_):not(#_) {
+  inset: 0 !important;
+  background-size: cover !important;
+  background-position: center !important;
+}
+html body .hp-own .own-card::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(0,0,0,.62) 0%, rgba(0,0,0,.32) 42%, rgba(0,0,0,.06) 68%, transparent 78%);
+}
+html body .hp-own .own-card > div:nth-child(2):not(#_):not(#_):not(#_) {
+  position: absolute !important;
+  z-index: 2;
+  inset: 0 0 auto !important;
+  display: block !important;
+  padding: 18px 16px !important;
+}
+html body .hp-own .own-card > div:nth-child(2) > div > div:first-child:not(#_):not(#_) {
+  color: #fff !important;
+  font-size: clamp(18px, 1.6vw, 24px) !important;
+  line-height: 1.1 !important;
+  letter-spacing: 0 !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,.28);
+}
+html body .hp-own .own-card > div:nth-child(2) > div > div:nth-child(2):not(#_):not(#_) {
+  display: none !important;
+}
+html body .hp-own .own-card .own-go:not(#_):not(#_):not(#_) {
+  z-index: 2;
+  top: auto !important;
+  right: auto !important;
+  bottom: 12px !important;
+  left: 12px !important;
+  width: 40px !important;
+  height: 40px !important;
+  margin: 0 !important;
+  border-radius: 50% !important;
+  background: #fff !important;
+  color: #1c1c1c !important;
+  box-shadow: none !important;
+}
+html body .hp-own .own-card .own-go::before { display: none !important; }
+html body .hp-own .own-card .own-go svg {
+  width: 20px !important;
+  height: 20px !important;
+  filter: none !important;
+}
+@media (min-width: 761px) and (max-width: 1024px) {
+  html body .hp-own > div:nth-of-type(2):not(#_):not(#_) { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+@media (max-width: 760px) {
+  html body .hp-own > div:nth-of-type(2):not(#_):not(#_) { grid-template-columns: minmax(0, 1fr) !important; gap: 16px !important; }
+  html body .hp-own .own-card > div:nth-child(2) > div > div:first-child:not(#_):not(#_) { font-size: 24px !important; }
+}
+
 /* Bruno's diet chart: navy card, white text, lilac value pills stay the brightest thing */
 html body .fd-sec .fd-card:not(#_):not(#_) { background: #0E2671; border-color: #0E2671; }
 html body .fd-sec .fd-card:not(#_) .fd-title:not(#_) { color: #FFFFFF; }
